@@ -139,4 +139,6 @@ ak-rain.exe --windows                      # 列出可见窗口
 
 ## 许可
 
-本仓库暂未添加开源许可证（LICENSE）。如需使用/分发代码，请先与作者联系。
+本项目采用 [MIT License](LICENSE) 开源。
+
+Copyright (c) 2026 guguluan
