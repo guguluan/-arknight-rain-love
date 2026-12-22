@@ -1,0 +1,24 @@
+# 构建产物
+*.exe
+*.pdb
+*.obj
+
+# 运行期生成
+ak-rain.log
+ak-rain.log.*
+config.json
+captures/
+samples/
+frames/
+cur.png
+
+# 音乐（版权原因，自行准备）
+music/
+*.mp3
+*.mp4
+
+# 备份 / 发行包 / 工具
+versions/
+dist/
+tools/
+*.zip
